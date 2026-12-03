@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Varad 👋
 
-<!--
-**varadchitale498/varadchitale498** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MSc Data Science Student | Aspiring Data Engineer
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- MSc Data Science at Fergusson College, Pune.
+- BSc Computer Science (CGPA: 8.01).
+- Interested in data engineering, data integration
+  and scalable data platforms.
+- Open to Data Engineering internship opportunities.
+- Long-term career goal: Japan 🇯🇵
+
+## Technical Skills
+
+- Languages: Python, SQL
+- Databases: MySQL, Microsoft SQL Server
+- Frameworks: FastAPI, SQLAlchemy
+- Tools: Linux, VS Code, MySQL Workbench
+
+## Currently Learning
+
+- ETL and ELT Pipelines
+- Advanced SQL
+- PostgreSQL
+- Data Warehousing
+- Cloud Computing
+
+## Academic Projects
+
+- Hospital Readmission Risk Intelligence System
+- EV Charging Management Database
+- Movie Streaming Database
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/varad-chitale-7161772a3/)
